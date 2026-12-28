@@ -1,7 +1,7 @@
 # Auto-managed by `nix run .#update-version`. Manual edits will be overwritten by the next bump.
 {
-  assetHash = "sha256-leV+7L4V1FcLA1O60Onu4zZWyKTlM67oZ3ga2+LacB0=";
-  sourceHash = "sha256-TGMZIyWfB+J/pGqP15LZQKjpvW2awTa/CwarJgpSvEw=";
-  sourceRev = "9749a871ac9f4fec0bc51eea60116890314e5e37";
-  version = "1.5.0";
+  assetHash = "sha256-qMnGc4IC4vztVV3YYKlTxWwM0Fn3UEHnAQroGjKAJkY=";
+  sourceHash = "sha256-NQezyRSjdZWTmD3O55rawjl1L7gT6hKaP7EeMsw9/ws=";
+  sourceRev = "4661e494f052c83c80dade1318e5710238340be6";
+  version = "1.4.1";
 }
